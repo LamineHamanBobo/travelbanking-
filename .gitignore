@@ -26,3 +26,6 @@ mobile/pubspec.lock
 # OS / editor
 .DS_Store
 *.log
+
+# Claude Code worktrees
+.claude/
