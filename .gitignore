@@ -1,1 +1,28 @@
-.claude/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/.venv/
+
+# Env (kept .env for mock convenience; ignore real secrets variants)
+*.env.local
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Uploads (keep folder, ignore contents)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.packages
+mobile/pubspec.lock
+
+# OS / editor
+.DS_Store
+*.log
